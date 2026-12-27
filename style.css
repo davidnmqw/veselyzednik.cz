@@ -42,7 +42,7 @@ a {
 }
 
 .logo {
-    font-size: 19px;
+    font-size: 29px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -159,7 +159,7 @@ h1 span {
 }
 
 .section {
-    padding: 100px 8%;
+    padding: 55px 8%;
 }
 
 .section-heading {
@@ -291,7 +291,7 @@ footer p {
     }
 
     .section {
-        padding: 70px 6%;
+        padding: 45px 6%;
     }
 
     .service-grid,
